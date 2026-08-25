@@ -64,6 +64,7 @@
             txtNumberGrade.Name = "txtNumberGrade";
             txtNumberGrade.Size = new Size(150, 31);
             txtNumberGrade.TabIndex = 1;
+            txtNumberGrade.TextChanged += txtNumberGrade_TextChanged;
             // 
             // btnCalculate
             // 
@@ -73,6 +74,7 @@
             btnCalculate.TabIndex = 2;
             btnCalculate.Text = "&Calculate";
             btnCalculate.UseVisualStyleBackColor = true;
+            btnCalculate.Click += btnCalculate_Click;
             // 
             // btnExit
             // 
@@ -82,6 +84,7 @@
             btnExit.TabIndex = 3;
             btnExit.Text = "E&xit";
             btnExit.UseVisualStyleBackColor = true;
+            btnExit.Click += btnExit_Click;
             // 
             // txtLetterGrade
             // 
